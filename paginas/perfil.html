@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Perfil de usuario de JAD Mathy, plataforma de aprendizaje de matemáticas.">
+
+    <title>Mi Perfil | JAD Mathy</title>
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="estilos/estilo_perfil.css">
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="estilo_perfil.css">
+
+    <!-- JavaScript -->
+    <script src="perfil.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- Menú responsive -->
+    <input type="checkbox" id="menu-toggle">
+
+    <!-- Barra lateral -->
+    <aside class="sidebar">
+
+        <label for="menu-toggle" class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="logo-text">
+                <h3>Mathy</h3>
+                <span>Aventura matemática</span>
+            </div>
+
+        </label>
+
+        <!-- Navegación -->
+        <nav class="navigation">
+
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-table-columns"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="lecciones.html" class="nav-item">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Lecciones</span>
+            </a>
+
+            <a href="ejercicios.html" class="nav-item">
+                <i class="fa-solid fa-pen"></i>
+                <span>Ejercicios</span>
+            </a>
+
+            <a href="logros.html" class="nav-item">
+                <i class="fa-solid fa-medal"></i>
+                <span>Logros</span>
+            </a>
+
+            <a href="perfil.html" class="nav-item active">
+                <i class="fa-solid fa-user"></i>
+                <span>Mi Perfil</span>
+            </a>
+
+        </nav>
+
+        <!-- Configuración -->
+        <div class="sidebar-footer">
+
+            <a href="ajustes.html" class="nav-item">
+                <i class="fa-solid fa-gear"></i>
+                <span>Ajustes</span>
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- Fondo del menú -->
+    <label for="menu-toggle" class="menu-overlay"></label>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+
+        <!-- Encabezado -->
+        <header class="topbar">
+
+            <h1>Mi Perfil de Usuario</h1>
+
+            <div class="topbar-actions">
+
+                <div class="points">
+                    <i class="fa-solid fa-star"></i>
+                    <span id="user-xp">1.240 XP</span>
+                </div>
+
+                <button class="profile-button" id="profile-button"
+                    type="button" aria-label="Información del perfil">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Perfil -->
+        <section class="profile-container">
+
+            <!-- Información del estudiante -->
+            <article class="profile-card">
+
+                <button class="add-button" id="add-button"
+                    type="button" aria-label="Cambiar avatar">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                </button>
+
+                <div class="avatar">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span class="avatar-name" id="avatar-name">
+                        Mathy
+                    </span>
+
+                </div>
+
+                <div class="student-info">
+
+                    <h2 id="student-name">
+                        ¡Hola, JAD Aventurero!
+                    </h2>
+
+                    <p id="student-level">
+                        Estudiante Nivel 15
+                    </p>
+
+                </div>
+
+                <div class="security-status">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <span>
+                        Tu cuenta es segura y está verificada
+                    </span>
+
+                </div>
+
+            </article>
+
+            <!-- Seguridad -->
+            <article class="security-card" id="security-card">
+
+                <div class="security-header">
+
+                    <h2>Configuración de Seguridad</h2>
+
+                    <button class="close-button" id="close-button"
+                        type="button" aria-label="Cerrar panel">
+
+                        <i class="fa-solid fa-xmark"></i>
+
+                    </button>
+
+                </div>
+
+                <!-- Credenciales -->
+                <div class="credentials">
+
+                    <!-- Correo -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Correo electrónico
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input type="email"
+                                id="email"
+                                value="estudiante@mathy.com"
+                                readonly>
+
+                            <i class="fa-solid fa-lock input-lock"></i>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div class="form-group">
+
+                        <label for="password">
+                            Contraseña actual
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password"
+                                id="password"
+                                value=""
+                                placeholder="Contraseña protegida"
+                                readonly>
+
+                            <button type="button"
+                                id="toggle-password"
+                                class="password-toggle"
+                                aria-label="Mostrar contraseña">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="security-description">
+                    Para proteger tus datos, debes verificar tu identidad
+                    antes de editar.
+                </p>
+
+                <!-- Enviar código -->
+                <button class="send-code-button"
+                    id="send-code-button"
+                    type="button">
+
+                    Enviar código de acceso
+
+                </button>
+
+                <!-- Mensaje -->
+                <div class="information-message"
+                    id="information-message"
+                    role="status"
+                    aria-live="polite"
+                    hidden>
+
+                    <i class="fa-regular fa-circle-info"></i>
+
+                    <p id="information-text"></p>
+
+                </div>
+
+                <!-- Verificación -->
+                <div class="verification-section">
+
+                    <label for="verification-code">
+                        Ingresa el código de verificación
+                    </label>
+
+                    <div class="verification-form">
+
+                        <div class="input-wrapper code-input">
+
+                            <i class="fa-solid fa-key"></i>
+
+                            <input type="text"
+                                id="verification-code"
+                                placeholder="Código de 6 caracteres"
+                                maxlength="6"
+                                autocomplete="one-time-code"
+                                disabled>
+
+                        </div>
+
+                        <button class="verify-button"
+                            id="verify-button"
+                            type="button"
+                            disabled>
+
+                            Verificar código
+
+                        </button>
+
+                    </div>
+
+                    <p id="verification-message"
+                        role="status"
+                        aria-live="polite"></p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- Decoraciones -->
+        <div class="decoration decoration-green">
+            <i class="fa-solid fa-plus"></i>
+        </div>
+
+        <div class="decoration decoration-purple">
+            <i class="fa-solid fa-minus"></i>
+        </div>
+
+    </main>
+
+</body>
+
+</html>
