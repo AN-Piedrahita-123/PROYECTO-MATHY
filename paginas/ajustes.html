@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Personaliza tus preferencias y configura tu experiencia de aprendizaje en JAD Mathy.">
+
+    <title>Mathy | Ajustes</title>
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="estilo_ajustes.css">
+
+    <!-- FUENTE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="js/ajustes.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         ENCABEZADO
+    ====================================== -->
+
+    <header class="header">
+
+        <button class="menu-btn"
+            id="menuBtn"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <a href="index.html" class="brand">
+
+            <div class="brand-logo">M</div>
+
+            <div>
+                <h2>Mathy</h2>
+                <p>Aprende matemáticas</p>
+            </div>
+
+        </a>
+
+    </header>
+
+
+    <!-- =====================================
+         MENÚ LATERAL
+    ====================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <p class="sidebar-title">Navegación</p>
+
+        <nav aria-label="Navegación principal">
+
+            <a href="index.html">
+                <i class="fa-solid fa-table-columns"></i>
+                Dashboard
+            </a>
+
+            <a href="lecciones.html">
+                <i class="fa-solid fa-book-open"></i>
+                Lecciones
+            </a>
+
+            <a href="ejercicios.html">
+                <i class="fa-solid fa-pen"></i>
+                Ejercicios
+            </a>
+
+            <a href="estadisticas.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Estadísticas
+            </a>
+
+            <a href="logros.html">
+                <i class="fa-solid fa-medal"></i>
+                Logros
+            </a>
+
+            <a href="perfil.html">
+                <i class="fa-solid fa-user"></i>
+                Mi Perfil
+            </a>
+
+            <a href="ajustes.html" class="active" aria-current="page">
+                <i class="fa-solid fa-gear"></i>
+                Ajustes
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- FONDO DEL MENÚ -->
+
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- =====================================
+         CONTENIDO PRINCIPAL
+    ====================================== -->
+
+    <main class="main">
+
+        <!-- TÍTULO -->
+
+        <div class="page-title">
+
+            <h1>Ajustes</h1>
+
+            <p>Personaliza tu experiencia de aprendizaje.</p>
+
+        </div>
+
+
+        <!-- =====================================
+             APARIENCIA
+        ====================================== -->
+
+        <section class="settings-card">
+
+            <div class="section-info">
+
+                <h3>
+                    <i class="fa-solid fa-palette"></i>
+                    Apariencia
+                </h3>
+
+                <p>Selecciona el tema visual que prefieras.</p>
+
+            </div>
+
+            <div class="section-content theme-options">
+
+                <!-- TEMA CLARO -->
+
+                <button
+                    class="theme-option selected"
+                    id="lightTheme"
+                    type="button"
+                    aria-pressed="true">
+
+                    <span>☀</span>
+
+                    <strong>Claro</strong>
+
+                    <div class="theme-preview light-preview">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </button>
+
+
+                <!-- TEMA OSCURO -->
+
+                <button
+                    class="theme-option"
+                    id="darkTheme"
+                    type="button"
+                    aria-pressed="false">
+
+                    <span>☾</span>
+
+                    <strong>Oscuro</strong>
+
+                    <div class="theme-preview dark-preview">
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PERFIL
+        ====================================== -->
+
+        <section class="settings-card">
+
+            <div class="section-info">
+
+                <h3>
+                    <i class="fa-solid fa-user"></i>
+                    Perfil
+                </h3>
+
+                <p>Administra la información de tu cuenta.</p>
+
+            </div>
+
+            <div class="section-content profile-options">
+
+                <button
+                    class="profile-btn"
+                    id="usernameBtn"
+                    type="button">
+
+                    <span>
+                        <i class="fa-solid fa-user-pen"></i>
+                        Cambiar nombre de usuario
+                    </span>
+
+                    <span>›</span>
+
+                </button>
+
+
+                <button
+                    class="profile-btn"
+                    id="passwordBtn"
+                    type="button">
+
+                    <span>
+                        <i class="fa-solid fa-lock"></i>
+                        Cambiar contraseña
+                    </span>
+
+                    <span>›</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ACCESIBILIDAD
+        ====================================== -->
+
+        <section class="settings-card">
+
+            <div class="section-info">
+
+                <h3>
+                    <i class="fa-solid fa-universal-access"></i>
+                    Accesibilidad
+                </h3>
+
+                <p>Configura tu experiencia de aprendizaje.</p>
+
+            </div>
+
+            <div class="section-content">
+
+                <!-- TAMAÑO DEL TEXTO -->
+
+                <div class="access-row">
+
+                    <label for="textSize">
+                        Tamaño del texto
+                    </label>
+
+                    <input
+                        type="range"
+                        id="textSize"
+                        min="80"
+                        max="120"
+                        step="5"
+                        value="100">
+
+                    <span id="textValue">100%</span>
+
+                </div>
+
+
+                <!-- CONTRASTE -->
+
+                <div class="access-row">
+
+                    <label for="contrast">
+                        Contraste
+                    </label>
+
+                    <input
+                        type="range"
+                        id="contrast"
+                        min="20"
+                        max="100"
+                        step="5"
+                        value="60">
+
+                    <span id="contrastValue">60%</span>
+
+                </div>
+
+
+                <!-- PISTAS -->
+
+                <div class="access-row">
+
+                    <span>Activar pistas</span>
+
+                    <div class="toggle-options">
+
+                        <button
+                            class="toggle-btn active"
+                            id="hintsOn"
+                            type="button"
+                            aria-pressed="true">
+
+                            ✓ Activado
+
+                        </button>
+
+                        <button
+                            class="toggle-btn"
+                            id="hintsOff"
+                            type="button"
+                            aria-pressed="false">
+
+                            Desactivado
+
+                        </button>
+
+                    </div>
+
+                    <span></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             PROGRESO
+        ====================================== -->
+
+        <section class="settings-card">
+
+            <div class="section-info">
+
+                <h3>
+                    <i class="fa-solid fa-chart-line"></i>
+                    Progreso
+                </h3>
+
+                <p>Administra tu avance en la aplicación.</p>
+
+            </div>
+
+            <div class="section-content">
+
+                <button
+                    class="delete-btn"
+                    id="deleteProgress"
+                    type="button">
+
+                    <span>
+
+                        <strong>Eliminar progreso</strong>
+
+                        <small>
+                            Esta acción no se puede deshacer.
+                        </small>
+
+                    </span>
+
+                    <span>›</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             MENSAJES DEL SISTEMA
+        ====================================== -->
+
+        <div
+            id="settingsMessage"
+            class="settings-message"
+            role="status"
+            aria-live="polite"
+            hidden>
+
+        </div>
+
+
+        <!-- =====================================
+             BOTONES DE ACCIÓN
+        ====================================== -->
+
+        <div class="footer-actions">
+
+            <button
+                class="action-btn"
+                id="cancelBtn"
+                type="button">
+
+                Cancelar
+
+            </button>
+
+            <button
+                class="action-btn primary"
+                id="applyBtn"
+                type="button">
+
+                ✓ Aplicar cambios
+
+            </button>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
