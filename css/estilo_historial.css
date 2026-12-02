@@ -1,0 +1,538 @@
+
+/* =========================================
+   CONTENEDOR PRINCIPAL DEL DASHBOARD
+========================================= */
+
+.dashboard-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 35px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 28px;
+    align-items: start;
+}
+
+.dashboard-content {
+    min-width: 0;
+}
+
+
+/* =========================================
+   SECCIÓN DE BIENVENIDA
+========================================= */
+
+.welcome-section {
+    margin-bottom: 28px;
+}
+
+.welcome-section h1 {
+    font-size: 25px;
+    line-height: 1.4;
+    font-weight: 700;
+    color: var(--text-color);
+
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+
+/* =========================================
+   SECCIÓN DE RENDIMIENTO
+========================================= */
+
+.performance-section {
+    background-color: var(--white);
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-color);
+
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+
+/* =========================================
+   GRÁFICA DE BARRAS
+========================================= */
+
+.chart-container {
+    min-height: 245px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+
+    gap: 25px;
+    padding: 15px 10px 5px;
+}
+
+.chart-item {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+.chart-percentage {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.chart-bar-area {
+    width: 100%;
+    max-width: 65px;
+    height: 170px;
+
+    display: flex;
+    align-items: flex-end;
+
+    overflow: hidden;
+
+    background-color: #f0f2f5;
+    border-radius: 9px;
+}
+
+.chart-bar {
+    width: 100%;
+    height: var(--bar-height);
+
+    border-radius: 9px 9px 0 0;
+
+    transition: height 0.5s ease;
+    animation: chart-grow 1s ease;
+}
+
+@keyframes chart-grow {
+    from {
+        height: 0;
+    }
+
+    to {
+        height: var(--bar-height);
+    }
+}
+
+
+/* =========================================
+   COLORES DE LAS MATERIAS
+========================================= */
+
+.blue-bar {
+    background-color: #1976d2;
+}
+
+.purple-bar {
+    background-color: #9c6ade;
+}
+
+.green-bar {
+    background-color: #4caf50;
+}
+
+.cyan-bar {
+    background-color: #00acc1;
+}
+
+.blue-text {
+    color: #1976d2;
+}
+
+.purple-text {
+    color: #9c6ade;
+}
+
+.green-text {
+    color: #4caf50;
+}
+
+.cyan-text {
+    color: #00acc1;
+}
+
+
+/* =========================================
+   ETIQUETAS DE LA GRÁFICA
+========================================= */
+
+.chart-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   SECCIÓN INFERIOR DEL DASHBOARD
+========================================= */
+
+.dashboard-bottom {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+
+    gap: 18px;
+}
+
+
+/* =========================================
+   TARJETA DE MATERIA MÁS FUERTE
+========================================= */
+
+.strongest-subject-card {
+    flex: 1;
+
+    padding: 20px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 10px;
+}
+
+.card-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    color: var(--text-secondary);
+}
+
+.strongest-subject-card h2 {
+    font-size: 16px;
+    line-height: 1.4;
+    color: var(--primary-color);
+}
+
+
+/* =========================================
+   BOTÓN PRACTICAR
+========================================= */
+
+.practice-button {
+    min-width: 180px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 18px;
+
+    background-color: var(--primary-color);
+    color: var(--white);
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    border-radius: var(--border-radius);
+
+    transition: var(--transition);
+}
+
+.practice-button span {
+    font-size: 20px;
+}
+
+.practice-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(25, 118, 210, 0.18);
+}
+
+
+/* =========================================
+   COLUMNA LATERAL DE PROGRESO
+========================================= */
+
+.progress-sidebar {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =========================================
+   TARJETA DE PROGRESO ACTUAL
+========================================= */
+
+.progress-card {
+    padding: 23px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.progress-label {
+    display: block;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    color: var(--text-secondary);
+
+    margin-bottom: 13px;
+}
+
+.progress-card h2 {
+    font-size: 19px;
+    line-height: 1.4;
+
+    color: var(--text-color);
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   BARRA DE PROGRESO
+========================================= */
+
+.progress-track {
+    width: 100%;
+    height: 11px;
+
+    overflow: hidden;
+
+    background-color: #e9edf2;
+    border-radius: 20px;
+
+    margin-bottom: 22px;
+}
+
+.progress-fill {
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #1976d2,
+        #42a5f5
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.5s ease;
+}
+
+
+/* =========================================
+   BOTÓN CONTINUAR APRENDIENDO
+========================================= */
+
+.continue-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 10px;
+
+    background-color: #edf5ff;
+    color: var(--primary-color);
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    border-radius: 8px;
+
+    transition: var(--transition);
+}
+
+.continue-button:hover {
+    background-color: #dcecff;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dashboard-container {
+        grid-template-columns: minmax(0, 1fr) 240px;
+        gap: 18px;
+
+        padding: 25px;
+    }
+
+    .performance-section {
+        padding: 20px;
+    }
+
+    .chart-container {
+        gap: 15px;
+    }
+
+    .dashboard-bottom {
+        flex-direction: column;
+    }
+
+    .practice-button {
+        min-width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET PEQUEÑA
+========================================= */
+
+@media (max-width: 750px) {
+
+    .dashboard-container {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-sidebar {
+        max-width: 100%;
+    }
+
+    .progress-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MÓVIL
+========================================= */
+
+@media (max-width: 600px) {
+
+    .dashboard-container {
+        padding: 22px 16px;
+        gap: 20px;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+
+    .welcome-section p {
+        font-size: 12px;
+    }
+
+    .performance-section {
+        padding: 18px 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 16px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+    .chart-container {
+        min-height: 220px;
+        gap: 10px;
+        padding: 10px 2px;
+    }
+
+    .chart-bar-area {
+        height: 145px;
+        max-width: 48px;
+    }
+
+    .chart-percentage {
+        font-size: 13px;
+    }
+
+    .chart-label {
+        font-size: 10px;
+    }
+
+    .strongest-subject-card {
+        padding: 17px;
+    }
+
+    .strongest-subject-card h2 {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MÓVIL PEQUEÑO
+========================================= */
+
+@media (max-width: 380px) {
+
+    .chart-container {
+        gap: 6px;
+    }
+
+    .chart-label {
+        font-size: 9px;
+    }
+
+    .chart-bar-area {
+        max-width: 42px;
+    }
+
+    .chart-percentage {
+        font-size: 12px;
+    }
+
+    .progress-card h2 {
+        font-size: 17px;
+    }
+
+}
